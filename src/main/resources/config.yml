@@ -34,7 +34,7 @@ herobrine-texture-value: ""
 herobrine-texture-signature: ""
 
 # Name shown on Herobrine's nametag (leave empty "" to hide it)
-herobrine-display-name: "Herobrine"
+herobrine-display-name: ""
 
 # Fake items that appear on the ground ONLY for the target. They vanish with a
 # pickup sound when walked into and never reach their inventory.
