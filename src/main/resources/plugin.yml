@@ -1,0 +1,17 @@
+name: TheTroller
+version: '${version}'
+main: dev.troller.TrollerPlugin
+api-version: '26.3'
+description: Private prank remote.
+permissions:
+  troller.admin:
+    description: Use /troller give and /troller reload
+    default: op
+  troller.use:
+    description: Craft and use the troller remote
+    default: true
+commands:
+  troller:
+    description: Admin commands for TheTroller
+    usage: /troller <give|reload>
+    permission: troller.admin

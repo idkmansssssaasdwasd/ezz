@@ -1,0 +1,50 @@
+# How long (minutes) the random "haunt" mode runs for a target
+haunt-minutes: 10
+
+# Names used by ghost chat / haunt mode
+fake-names:
+  - "ENTITY_NOTFOUND"
+  - "null"
+  - "________"
+  - "???"
+
+# Messages used by ghost chat (shown as normal chat: <name> message)
+creepy-messages:
+  - "behind you"
+  - "you shouldn't have dug there"
+  - "why did you leave"
+  - "i can see your base"
+  - "stop mining"
+  - "are you alone?"
+
+# Titles used by the fake advancement prank
+fake-advancements:
+  - "I See You"
+  - "Don't Look Back"
+  - "Not Alone"
+
+# Stalker mode (random Herobrine / mob visions) duration in minutes
+stalker-minutes: 15
+
+# Herobrine skin. Name is looked up from Mojang (server must be online-mode).
+# To use your own skin (skin/herobrine-skin.png): upload it at mineskin.org and paste the
+# value + signature below. When both are filled in they override the name above.
+herobrine-skin-name: "Herobrine"
+herobrine-texture-value: ""
+herobrine-texture-signature: ""
+
+# Name shown on Herobrine's nametag (leave empty "" to hide it)
+herobrine-display-name: "Herobrine"
+
+# Fake items that appear on the ground ONLY for the target. They vanish with a
+# pickup sound when walked into and never reach their inventory.
+# Format: MATERIAL  or  MATERIAL|Custom name
+fake-items:
+  - "DIAMOND"
+  - "PLAYER_HEAD|Az0x_551"
+  - "PAPER|they are watching"
+  - "ENDER_EYE"
+  - "TOTEM_OF_UNDYING"
+
+# How long (seconds) glitch control lasts before it ends by itself
+glitch-seconds: 30
